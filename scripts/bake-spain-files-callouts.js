@@ -39,6 +39,10 @@ const FILES = {
     en: ["/the-spain-files/digital-certificate-clave-spain/", "Digital certificate and Cl@ve in Spain: which one you can get first"],
     es: ["/es/the-spain-files/certificado-digital-clave/", "Certificado digital y Cl@ve en España: cuál puedes conseguir primero"],
   },
+  tax: {
+    en: ["/the-spain-files/tax-residency-spain/", "Tax residency in Spain and your first Renta: what to know in your first year", "Practical guide (The Spain Files):"],
+    es: ["/es/the-spain-files/residencia-fiscal-espana/", "Residencia fiscal en España y tu primera Renta: qué debes saber en tu primer año", "Guía práctica (The Spain Files):"],
+  },
   bank: {
     en: ["/the-spain-files/bank-account-spain/", "Opening a bank account in Spain: practical guide"],
     es: ["/the-spain-files/abrir-cuenta-bancaria-espana/", "Abrir una cuenta bancaria en España: guía práctica"],
@@ -57,6 +61,8 @@ const PAGES = [
   ["guides/es/tie", "tie", "es", "legacy"],
   ["guides/digital", "digital", "en", "legacy"],
   ["guides/es/digital", "digital", "es", "legacy"],
+  ["guides/taxes", "tax", "en", "legacy"],
+  ["guides/es/taxes", "tax", "es", "legacy"],
   ["guides/banking", "bank", "en", "legacy"],
   ["guides/es/banking", "bank", "es", "legacy"],
   ["living-in-spain/opening-a-bank-account", "bank", "en", "system"],
@@ -68,8 +74,8 @@ const STYLE_MARK = "data-spain-files-callout-style";
 const STYLE = `\n    <style ${STYLE_MARK}>\n      .spain-files-callout { max-width: 68ch; margin: 1rem 0 0; padding: 0.75rem 0.95rem; border-left: 4px solid #f97316; border-radius: 10px; background: #fff4ea; color: #1b2030; font-size: 0.98rem; line-height: 1.55; }\n      .spain-files-callout a { color: #9a3412; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }\n    </style>`;
 
 function callout(key, lang) {
-  const [href, title] = FILES[key][lang];
-  const lead = lang === "es" ? "Por experiencia (The Spain Files):" : "From experience (The Spain Files):";
+  const [href, title, customLead] = FILES[key][lang];
+  const lead = customLead || (lang === "es" ? "Por experiencia (The Spain Files):" : "From experience (The Spain Files):");
   return `<p class="spain-files-callout" ${MARK}><strong>${lead}</strong> <a href="${href}">${title} →</a></p>`;
 }
 
