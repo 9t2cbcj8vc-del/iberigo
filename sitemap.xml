@@ -235,6 +235,18 @@
     <priority>0.7</priority>
     <lastmod>2026-11-12</lastmod>
   </url>
+  <url>
+    <loc>https://iberigo.eu/the-spain-files/tax-residency-spain/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://iberigo.eu/es/the-spain-files/residencia-fiscal-espana/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-07</lastmod>
+  </url>
 
   <url>
     <loc>https://iberigo.eu/the-spain-files/bank-account-spain/</loc>
