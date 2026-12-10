@@ -16,6 +16,9 @@ DATA_DIR = ROOT / "scripts" / "action-first"
 PANEL_MARKER = "data-iberigo-action-first"
 STYLE_MARKER = "data-iberigo-action-first-style"
 REQUIRED_ITEM_IDS = ("procedure", "where", "select", "forms", "bring", "after")
+# "next" is an optional trailing item (added for NIE in PR #226: the TIE
+# next step after a visa). It is allowed after "after" and nowhere else.
+OPTIONAL_TRAILING_ITEM_IDS = ("next",)
 PLACEHOLDERS = ("Content under editorial review", "TBD", "TODO")
 
 
@@ -46,8 +49,9 @@ def load_configs() -> list[tuple[Path, dict]]:
         if data.get("lang") not in {"en", "es"}:
             raise AssertionError(f"{file_path.name}: unsupported language {data.get('lang')!r}")
         ids = [item.get("id") for item in data.get("items", [])]
-        if ids != list(REQUIRED_ITEM_IDS):
-            raise AssertionError(f"{file_path.name}: action item ids/order={ids!r}, expected {list(REQUIRED_ITEM_IDS)!r}")
+        allowed = list(REQUIRED_ITEM_IDS) + list(OPTIONAL_TRAILING_ITEM_IDS)
+        if ids != list(REQUIRED_ITEM_IDS) and ids != allowed:
+            raise AssertionError(f"{file_path.name}: action item ids/order={ids!r}, expected {list(REQUIRED_ITEM_IDS)!r} or {allowed!r}")
         checked = data.get("sourceChecked", "")
         try:
             checked_date = dt.date.fromisoformat(checked)

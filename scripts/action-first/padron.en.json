@@ -4,9 +4,9 @@
   "lang": "en",
   "eyebrow": "Do this next",
   "title": "Padrón: separate the national rule from the local process",
-  "intro": "The national rule is simple: register in the municipality where you normally live. The actual filing is municipal, so your town hall controls the appointment channel, local form and address evidence it asks you to provide.",
+  "intro": "The national rule is simple: registering is a legal obligation — everyone living in Spain must register in the municipality where they normally live (Ley 7/1985, art. 15). Registration is free. The actual filing is municipal, so your town hall controls the appointment channel, local form and address evidence it asks you to provide.",
   "status": "National rule · municipality-specific filing",
-  "sourceChecked": "2026-08-27",
+  "sourceChecked": "2026-12-10",
   "sourceCheckedLabel": "Official source checked",
   "items": [
     {
@@ -43,7 +43,7 @@
     {
       "id": "after",
       "label": "Ask for next",
-      "text": "Ask how to obtain a volante or certificado de empadronamiento if another procedure needs proof. Padrón proves municipal residence/address; it does not itself grant immigration residence status."
+      "text": "Ask how to obtain a volante or certificado de empadronamiento if another procedure needs proof — the volante is the informative document for everyday procedures, while the certificado, signed by the town-hall secretary, is the formal proof for procedures with legal effects. If the town hall does not decide within 3 months, silence is positive and the registration is deemed granted. Padrón proves municipal residence/address; it does not itself grant immigration residence status."
     }
   ],
   "links": [

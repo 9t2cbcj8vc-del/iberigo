@@ -4,9 +4,9 @@
   "lang": "es",
   "eyebrow": "Haz esto ahora",
   "title": "Padrón: separa la regla nacional del trámite local",
-  "intro": "La regla nacional es sencilla: debes empadronarte en el municipio donde resides habitualmente. La gestión concreta es municipal, por lo que tu ayuntamiento determina el canal de cita, el formulario local y las pruebas de domicilio que debes aportar.",
+  "intro": "La regla nacional es sencilla: empadronarse es una obligación legal —toda persona que vive en España debe empadronarse en el municipio donde reside habitualmente (Ley 7/1985, art. 15). El trámite es gratuito. La gestión concreta es municipal, por lo que tu ayuntamiento determina el canal de cita, el formulario local y las pruebas de domicilio que debes aportar.",
   "status": "Regla nacional · tramitación específica de cada municipio",
-  "sourceChecked": "2026-08-27",
+  "sourceChecked": "2026-12-10",
   "sourceCheckedLabel": "Fuente oficial comprobada",
   "items": [
     {
@@ -43,7 +43,7 @@
     {
       "id": "after",
       "label": "Pide después",
-      "text": "Pregunta cómo obtener un volante o certificado de empadronamiento si otro trámite necesita justificante. El padrón acredita residencia/domicilio municipal; por sí solo no concede residencia a efectos de extranjería."
+      "text": "Pregunta cómo obtener un volante o certificado de empadronamiento si otro trámite necesita justificante: el volante es el documento informativo para trámites habituales, mientras que el certificado, firmado por el secretario del ayuntamiento, es la prueba formal para trámites con efectos jurídicos. Si el ayuntamiento no resuelve en 3 meses, el silencio es positivo y el empadronamiento se entiende concedido. El padrón acredita residencia/domicilio municipal; por sí solo no concede residencia a efectos de extranjería."
     }
   ],
   "links": [
