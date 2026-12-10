@@ -6,7 +6,7 @@
   "title": "TIE: your card filing checklist",
   "intro": "Use this for the physical TIE step once you have the visa, residence/stay authorization or favorable decision that supports your card. The TIE documents an existing legal status; it does not create that status by itself.",
   "status": "National Police procedure · appointment labels and supporting-document checks can vary",
-  "sourceChecked": "2026-08-28",
+  "sourceChecked": "2026-12-10",
   "sourceCheckedLabel": "Official source checked",
   "items": [
     {
@@ -27,7 +27,7 @@
     {
       "id": "forms",
       "label": "Forms and fee",
-      "text": "Prepare EX-17 and proof of payment of Modelo 790, código 012 for the applicable TIE card line. Check the current official fee and the line that matches your card before paying."
+      "text": "Prepare EX-17 and proof of payment of Modelo 790, código 012 for the applicable TIE card line: first card €16.08, renewal €19.30, long-duration / long-duration-EU €21.87, family member of a Spanish national €12.00. Check the current official fee and the line that matches your card before paying."
     },
     {
       "id": "bring",
@@ -44,7 +44,7 @@
     {
       "id": "after",
       "label": "What happens after",
-      "text": "The Police complete the identification/card-issuance step and give you the instructions for collection or the next step. Follow the collection instructions from that office; the TIE reflects the validity of the underlying authorization."
+      "text": "The Police complete the identification/card-issuance step and give you the instructions for collection or the next step. In most provinces you need a separate 'recogida de tarjeta' appointment to collect the card — bring the resguardo (receipt) and your passport, and check readiness via the lot ('lote') number on the resguardo. Follow the collection instructions from that office; the TIE reflects the validity of the underlying authorization."
     }
   ],
   "links": [

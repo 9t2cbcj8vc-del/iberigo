@@ -4,9 +4,9 @@
   "lang": "en",
   "eyebrow": "Do this next",
   "title": "NIE: your assignment filing card",
-  "intro": "Use this when you need a NIE assigned because you have an economic, professional or social connection with Spain. A NIE is an identification number; it is not, by itself, permission to live or work in Spain.",
+  "intro": "Use this when you need a NIE assigned because you have an economic, professional or social connection with Spain. Apply with form EX-15. A NIE is an identification number; it is not, by itself, permission to live or work in Spain.",
   "status": "National procedure · appointment handling can vary by province",
-  "sourceChecked": "2026-08-28",
+  "sourceChecked": "2026-12-10",
   "sourceCheckedLabel": "Official source checked",
   "items": [
     {
@@ -22,18 +22,18 @@
     {
       "id": "select",
       "label": "What to select",
-      "text": "Look for NIE assignment / Asignación de NIE in the appointment flow offered for your province. Do not choose EU registration or a TIE/fingerprinting appointment instead; the exact appointment label can vary by office."
+      "text": "Book a cita previa first — a prior appointment is required in most offices. Look for NIE assignment / Asignación de NIE in the appointment flow offered for your province. Do not choose EU registration or a TIE/fingerprinting appointment instead; the exact appointment label can vary by office."
     },
     {
       "id": "forms",
       "label": "Forms and fee",
-      "text": "Prepare EX-15 and the proof of payment for Modelo 790, código 012 that corresponds to NIE assignment. Check the current official fee before paying rather than relying on an old amount."
+      "text": "Prepare EX-15 and the proof of payment for Modelo 790, código 012 that corresponds to NIE assignment. The fee is €9.84 (Orden PJC/617/2025). Check the current official fee before paying rather than relying on an old amount."
     },
     {
       "id": "bring",
       "label": "Bring",
       "bullets": [
-        "Valid passport or identity document accepted for your case",
+        "Valid passport (original and copy) or identity document accepted for your case",
         "Completed EX-15",
         "Proof of payment of Modelo 790 código 012",
         "Documents showing the economic, professional or social reason for requesting the NIE",
@@ -44,7 +44,7 @@
     {
       "id": "after",
       "label": "What happens after",
-      "text": "If the request is accepted, you receive the assigned NIE for your dealings in Spain. The number does not replace the residence registration, visa or residence authorization that may separately apply to your stay."
+      "text": "If the request is accepted, you receive the assigned NIE for your dealings in Spain. The office has a maximum of 5 days to decide from registration of the request; in practice the number is often assigned the same day. The number does not replace the residence registration, visa or residence authorization that may separately apply to your stay."
     },
     {
       "id": "next",

@@ -6,7 +6,7 @@
   "title": "TIE: tu lista para tramitar la tarjeta",
   "intro": "Utiliza esta ficha para el trámite físico de la TIE cuando ya dispongas del visado, autorización de residencia/estancia o resolución favorable que da soporte a tu tarjeta. La TIE documenta una situación legal ya concedida; no la crea por sí sola.",
   "status": "Trámite nacional de Policía · las citas y comprobaciones documentales pueden variar",
-  "sourceChecked": "2026-08-28",
+  "sourceChecked": "2026-12-10",
   "sourceCheckedLabel": "Fuente oficial comprobada",
   "items": [
     {
@@ -27,7 +27,7 @@
     {
       "id": "forms",
       "label": "Formularios y tasa",
-      "text": "Prepara el EX-17 y el justificante de pago del Modelo 790, código 012 correspondiente a tu TIE. Comprueba la tasa oficial vigente y la opción que corresponda a tu tarjeta antes de pagar."
+      "text": "Prepara el EX-17 y el justificante de pago del Modelo 790, código 012 correspondiente a tu TIE: primera tarjeta 16,08 €, renovación 19,30 €, larga duración / larga duración-UE 21,87 €, familiar de nacional español 12,00 €. Comprueba la tasa oficial vigente y la opción que corresponda a tu tarjeta antes de pagar."
     },
     {
       "id": "bring",
@@ -44,7 +44,7 @@
     {
       "id": "after",
       "label": "Qué ocurre después",
-      "text": "La Policía realiza el trámite de identificación y expedición de la tarjeta y te indica cómo y cuándo continuar con la recogida. Sigue las instrucciones de esa oficina; la TIE refleja la vigencia de la autorización que la sustenta."
+      "text": "La Policía realiza el trámite de identificación y expedición de la tarjeta y te indica cómo y cuándo continuar con la recogida. En la mayoría de las provincias necesitas una cita aparte de recogida de tarjeta: lleva el resguardo y el pasaporte, y comprueba si está lista con el número de lote del resguardo. Sigue las instrucciones de esa oficina; la TIE refleja la vigencia de la autorización que la sustenta."
     }
   ],
   "links": [
