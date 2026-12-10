@@ -45,6 +45,11 @@
       "id": "after",
       "label": "Qué ocurre después",
       "text": "Si se acepta la solicitud, recibes el NIE asignado para tus gestiones en España. El número no sustituye el registro de residencia, visado o autorización de residencia que pueda corresponder por separado a tu estancia."
+    },
+    {
+      "id": "next",
+      "label": "¿Llegaste con visado? Tu siguiente paso es la TIE",
+      "text": "Si tu visado o permiso es de más de seis meses, solicita tu tarjeta TIE en persona en el plazo de un mes desde tu llegada a España. La TIE es la tarjeta física que acredita tu residencia — y en ella va impreso tu mismo número NIE. No te da la residencia por sí misma; documenta la autorización que ya tienes. Consulta la guía de la TIE para la cita de huellas, el EX-17 y la tasa 790-012."
     }
   ],
   "links": [
@@ -63,6 +68,10 @@
     {
       "label": "Registro UE si te mudas a España",
       "url": "/guides/es/eu-registration/"
+    },
+    {
+      "label": "Guía TIE: cita de huellas",
+      "url": "/guides/es/tie/"
     }
   ]
 }

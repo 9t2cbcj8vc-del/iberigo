@@ -45,6 +45,11 @@
       "id": "after",
       "label": "What happens after",
       "text": "If the request is accepted, you receive the assigned NIE for your dealings in Spain. The number does not replace the residence registration, visa or residence authorization that may separately apply to your stay."
+    },
+    {
+      "id": "next",
+      "label": "Arrived on a visa? Your next step is the TIE",
+      "text": "If your visa or permit is for more than six months, apply for your TIE card in person within one month of arriving in Spain. The TIE is the physical card that proves your residency — your same NIE number is printed on it. It does not give you residence by itself; it documents the authorisation you already have. See the TIE guide for the fingerprint appointment, EX-17 and the 790-012 fee."
     }
   ],
   "links": [
@@ -63,6 +68,10 @@
     {
       "label": "EU registration if you are moving to Spain",
       "url": "/guides/eu-registration/"
+    },
+    {
+      "label": "TIE guide: fingerprint appointment",
+      "url": "/guides/tie/"
     }
   ]
 }
