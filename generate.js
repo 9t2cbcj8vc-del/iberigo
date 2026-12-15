@@ -168,22 +168,22 @@ const GUIDES = {
   },
   nie: {
     en: {
-      process: "NIE number in Spain — what you need to know",
-      explanation: "Your NIE is the foreigner identification number required for banking, property, tax, and many official procedures in Spain. Police offices expect a specific, stated reason when you apply."
+      process: "NIE number in Spain — what it is and who needs one",
+      explanation: "What the NIE is and who needs one: Spain's foreigner identification number explained on one page, with the one-page EX-15 filing checklist. For the full step-by-step, see the complete NIE guide. Police offices expect a specific, stated reason when you apply."
     },
     es: {
-      process: "Número NIE en España — lo que necesitas saber",
-      explanation: "El NIE es el número de identificación de extranjeros necesario para banco, propiedad, impuestos y muchos trámites oficiales en España. La policía espera un motivo concreto al solicitar el NIE."
+      process: "Número NIE en España — qué es y quién lo necesita",
+      explanation: "Qué es el NIE y quién lo necesita: el número de identificación de extranjero explicado en una página, con la ficha resumida de solicitud (EX-15). Para el paso a paso completo, consulta la guía completa del NIE. La policía espera un motivo concreto al solicitar el NIE."
     }
   },
   tie: {
     en: {
-      process: "TIE card Spain: fingerprint appointment & EX-17",
-      explanation: "How to get your TIE card once approved: book the fingerprint (huellas) appointment, bring form EX-17 and the 790-012 fee, then collect the card."
+      process: "TIE card in Spain: checklist, EX-17, fees and deadlines",
+      explanation: "The TIE card checklist for any province in Spain: form EX-17, the 790-012 fee for each card type, the one-month deadline, the fingerprint appointment and collecting your card."
     },
     es: {
-      process: "Tarjeta TIE: cita de huellas, EX-17 y tasa 790",
-      explanation: "Cómo sacar la TIE: pide cita de toma de huellas, lleva el EX-17 y la tasa 790-012, y recoge la tarjeta. Solo tras aprobarse tu visado o autorización."
+      process: "Tarjeta TIE en España: requisitos, EX-17, tasas y plazos",
+      explanation: "La lista de trámites de la TIE para cualquier provincia de España: formulario EX-17, tasas 790-012 según el tipo de tarjeta, el plazo de un mes, la cita de huellas y la recogida de la tarjeta. Solo tras aprobarse tu visado o autorización."
     }
   },
   "social-security": {
