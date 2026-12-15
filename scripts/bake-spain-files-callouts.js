@@ -32,8 +32,8 @@ const FILES = {
     es: ["/es/the-spain-files/visado-nomada-digital/", "Visado de nómada digital en España"],
   },
   tie: {
-    en: ["/the-spain-files/tie-fingerprints-alicante/", "TIE fingerprint appointment in Alicante: booking, documents and tips"],
-    es: ["/es/the-spain-files/huellas-tie-alicante/", "Cita de huellas para el TIE en Alicante: reserva, documentos y consejos"],
+    en: ["/the-spain-files/tie-fingerprints-alicante/", "TIE fingerprint appointment in Alicante", "In Alicante province? The first-hand walkthrough:"],
+    es: ["/es/the-spain-files/huellas-tie-alicante/", "Cita de huellas para el TIE en Alicante", "¿Estás en la provincia de Alicante? La guía de primera mano:"],
   },
   digital: {
     en: ["/the-spain-files/digital-certificate-clave-spain/", "Digital certificate and Cl@ve in Spain: which one you can get first"],

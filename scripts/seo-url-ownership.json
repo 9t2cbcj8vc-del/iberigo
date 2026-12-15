@@ -91,5 +91,15 @@
       "/the-spain-files/nie-padron-tie-right-order/",
       "/es/the-spain-files/nie-padron-tie-orden-correcto/"
     ]
-  ]
+  ],
+  "intent_split": {
+    "/guides/nie/": "basic intent — what the NIE is, who needs one, one-page EX-15 filing checklist",
+    "/guides/es/nie/": "basic intent — qué es el NIE, quién lo necesita, ficha resumida EX-15 en una página",
+    "/the-spain-files/nie-spain/": "how-to intent — complete step-by-step guide to getting a NIE",
+    "/the-spain-files/como-obtener-nie-en-espana/": "how-to intent — guía completa paso a paso para conseguir un NIE",
+    "/guides/tie/": "national checklist intent — TIE checklist, EX-17, fees and deadlines for any province",
+    "/guides/es/tie/": "national checklist intent — lista de trámites del TIE, EX-17, tasas y plazos para cualquier provincia",
+    "/the-spain-files/tie-fingerprints-alicante/": "local walkthrough intent — TIE fingerprint appointment in Alicante province, first-hand",
+    "/es/the-spain-files/huellas-tie-alicante/": "local walkthrough intent — cita de huellas del TIE en la provincia de Alicante, de primera mano"
+  }
 }
