@@ -37,7 +37,11 @@
     "/the-spain-files/digital-certificate-clave-spain/",
     "/es/the-spain-files/certificado-digital-clave/",
     "/the-spain-files/tax-residency-spain/",
-    "/es/the-spain-files/residencia-fiscal-espana/"
+    "/es/the-spain-files/residencia-fiscal-espana/",
+    "/the-spain-files/no-cita-previa-appointments-spain/",
+    "/es/the-spain-files/sin-citas-previas-espana/",
+    "/the-spain-files/nie-padron-tie-right-order/",
+    "/es/the-spain-files/nie-padron-tie-orden-correcto/"
   ],
   "duplicate_aliases": {
     "/guides/study/": "/moving-to-spain/students/",
@@ -78,6 +82,14 @@
     [
       "/the-spain-files/nie-spain/",
       "/the-spain-files/como-obtener-nie-en-espana/"
+    ],
+    [
+      "/the-spain-files/no-cita-previa-appointments-spain/",
+      "/es/the-spain-files/sin-citas-previas-espana/"
+    ],
+    [
+      "/the-spain-files/nie-padron-tie-right-order/",
+      "/es/the-spain-files/nie-padron-tie-orden-correcto/"
     ]
   ]
 }

@@ -655,4 +655,28 @@
     <priority>0.8</priority>
     <lastmod>2026-12-10</lastmod>
   </url>
+  <url>
+    <loc>https://iberigo.eu/the-spain-files/no-cita-previa-appointments-spain/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://iberigo.eu/es/the-spain-files/sin-citas-previas-espana/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://iberigo.eu/the-spain-files/nie-padron-tie-right-order/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://iberigo.eu/es/the-spain-files/nie-padron-tie-orden-correcto/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-15</lastmod>
+  </url>
 </urlset>
