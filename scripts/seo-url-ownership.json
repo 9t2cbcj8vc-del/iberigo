@@ -41,7 +41,9 @@
     "/the-spain-files/no-cita-previa-appointments-spain/",
     "/es/the-spain-files/sin-citas-previas-espana/",
     "/the-spain-files/nie-padron-tie-right-order/",
-    "/es/the-spain-files/nie-padron-tie-orden-correcto/"
+    "/es/the-spain-files/nie-padron-tie-orden-correcto/",
+    "/the-spain-files/tie-renewal-lost-stolen-children/",
+    "/es/the-spain-files/renovacion-tie-perdida-robo-hijos/"
   ],
   "duplicate_aliases": {
     "/guides/study/": "/moving-to-spain/students/",
@@ -90,6 +92,10 @@
     [
       "/the-spain-files/nie-padron-tie-right-order/",
       "/es/the-spain-files/nie-padron-tie-orden-correcto/"
+    ],
+    [
+      "/the-spain-files/tie-renewal-lost-stolen-children/",
+      "/es/the-spain-files/renovacion-tie-perdida-robo-hijos/"
     ]
   ],
   "intent_split": {
