@@ -443,7 +443,7 @@ consulates: "Buscar tu consulado español",
 ex24: "Formulario oficial EX-24"
 });
 Object.assign(urls, {
-schengen: "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+schengen: "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
 ees: "https://home-affairs.ec.europa.eu/news/entry-exit-system-fully-operational-10-april-2026-who-exempt-2026-07-27_en",
 "etias-status": "https://www.travel-europe.europa.eu/etias/about-etias",
 mercurio: "https://sede.administracionespublicas.gob.es/pagina/index/directorio/mercurio2/language/es_ES",

@@ -549,7 +549,7 @@ const lifeAdminGuides = {
       ["FNMT appointment via Tax Agency", "https://www2.agenciatributaria.gob.es/wlpl/TOCP-MUTE/internet/identificacion"],
       ["FNMT appointment via Social Security", "https://w6.seg-social.es/ProsaInternetAnonimo/OnlineAccess?ARQ.SPM.ACTION=LOGIN&ARQ.SPM.APPTYPE=SERVICE&ARQ.IDAPP=CPMSWACS&ORGANISMO=I"],
       ["Cl@ve registration", "https://clave.gob.es/registro/como-puedo-registrarme"],
-      ["Cl@ve office finder", "https://administracion.gob.es/pag_Home/atencionCiudadana/encuentraTuOficina/OficinasRegistro_CLAVE.html"]
+      ["Cl@ve office finder", "https://administracion.gob.es/informacion/buscador-de-oficinas/oficinas-registro-clave"]
     ]
   }
 };
@@ -3435,7 +3435,7 @@ function renderRouteLinks(linkTypes, excludedUrls = new Set()) {
     "eu-family-entry": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-family/index_en.htm",
     "tie-form": "https://www.inclusion.gob.es/documents/410169/2156469/17-Formulario_TIE.pdf",
     "790-012": "https://sede.policia.gob.es/Tasa790_012/",
-    "padron-info": "https://administracion.gob.es/pagFront/espanaAdmon/directorioOrganigrama/entidadesLocales/entidadesLocales.htm",
+    "padron-info": "https://administracion.gob.es/espanaadmon/quienesquien/entidades-locales-ayuntamientos-estructuras-y-directorios",
     "social-security-number": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/afiliacion%20e%20inscripcion/202088/",
     "bank-santander": "https://www.bancosantander.es/particulares",
     "bank-bbva": "https://www.bbva.es/personas.html",
@@ -4774,7 +4774,7 @@ consulates: "Buscar tu consulado español",
 ex24: "Formulario oficial EX-24"
 });
 Object.assign(urls, {
-schengen: "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+schengen: "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
 ees: "https://home-affairs.ec.europa.eu/news/entry-exit-system-fully-operational-10-april-2026-who-exempt-2026-07-27_en",
 "etias-status": "https://www.travel-europe.europa.eu/etias/about-etias",
 mercurio: "https://sede.administracionespublicas.gob.es/pagina/index/directorio/mercurio2/language/es_ES",
