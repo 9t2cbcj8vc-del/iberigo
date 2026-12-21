@@ -43,7 +43,9 @@
     "/the-spain-files/nie-padron-tie-right-order/",
     "/es/the-spain-files/nie-padron-tie-orden-correcto/",
     "/the-spain-files/tie-renewal-lost-stolen-children/",
-    "/es/the-spain-files/renovacion-tie-perdida-robo-hijos/"
+    "/es/the-spain-files/renovacion-tie-perdida-robo-hijos/",
+    "/the-spain-files/deadline-calculators-spain/",
+    "/es/the-spain-files/calculadoras-plazos-espana/"
   ],
   "duplicate_aliases": {
     "/guides/study/": "/moving-to-spain/students/",
@@ -96,6 +98,10 @@
     [
       "/the-spain-files/tie-renewal-lost-stolen-children/",
       "/es/the-spain-files/renovacion-tie-perdida-robo-hijos/"
+    ],
+    [
+      "/the-spain-files/deadline-calculators-spain/",
+      "/es/the-spain-files/calculadoras-plazos-espana/"
     ]
   ],
   "intent_split": {
